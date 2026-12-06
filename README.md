@@ -5,6 +5,7 @@
 AeroTrack is a working robotics prototype developed for **EngEx 2025** that combines computer vision, edge computing, embedded systems, and mobile robotics. Rather than limiting a drone to aerial observation, AeroTrack uses a bird's-eye drone video feed processed on an **NVIDIA Jetson AGX Xavier** to recognize a selected target person, track an **ESP32-based ground robot**, and guide the robot to follow that person in real time.
 
 ---
+<img width="1345" height="1012" alt="DroidCam Robot Tracking Interface" src="https://github.com/user-attachments/assets/b90169c4-e0e8-44ca-b359-d2611c8d45e4" />
 
 ## Table of Contents
 
